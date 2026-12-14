@@ -52,7 +52,7 @@ export default function Page() {
                 onChange={(e) => setEmail(e.target.value)}
                 className="rounded-btn border border-line p-2 text-ink"
                 />
-                <label htmlForm="password" className="font-bold text-ink">Password:</label>
+                <label htmlFor="password" className="font-bold text-ink">Password:</label>
                 <input
                 id="password" type="password" required
                 value={password}
