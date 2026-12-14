@@ -1,3 +1,4 @@
+import { AuthContextProvider } from "../lib/auth-context";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Navbar from "./components/Navbar";
@@ -23,11 +24,13 @@ export default function RootLayout({ children }) {
       <body
         className={`${geistSans.variable} ${geistMono.variable} antialiased`}
       >
-        <Navbar />
+        <AuthContextProvider>
+          <Navbar />
 
         <main>
           {children}
         </main>
+        </AuthContextProvider>
       </body>
     </html>
   );
